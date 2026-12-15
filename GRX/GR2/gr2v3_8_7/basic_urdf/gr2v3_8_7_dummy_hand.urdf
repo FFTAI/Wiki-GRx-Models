@@ -3,6 +3,9 @@
   <mujoco>
     <compiler meshdir="../meshes" strippath="false" balanceinertia="true" fusestatic="false" discardvisual="false" />
   </mujoco>
+  <material name="shell">
+    <texture filename="../textures/base_color.png" />
+  </material>
   <link name="base_link">
     <inertial>
       <origin xyz="-0.0030357 6.968E-05 -0.087284" rpy="0 0 0" />
@@ -12,11 +15,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/base_link.STL" />
+        <mesh filename="../meshes/visual/base_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0.125 0.01" rpy="0 0 0" />
@@ -46,11 +47,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/waist_yaw_link.STL" />
+        <mesh filename="../meshes/visual/waist_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="waist_yaw_joint" type="revolute">
@@ -70,11 +69,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/torso_link.STL" />
+        <mesh filename="../meshes/visual/torso_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.13" rpy="0 0 0" />
@@ -98,11 +95,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/head_yaw_link.STL" />
+        <mesh filename="../meshes/visual/head_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="head_yaw_joint" type="revolute">
@@ -122,11 +117,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/head_pitch_link.STL" />
+        <mesh filename="../meshes/visual/head_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0.02 0 0.07" rpy="0 0 0" />
@@ -160,11 +153,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_upper_arm_pitch_link.STL" />
+        <mesh filename="../meshes/visual/left_upper_arm_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="left_shoulder_pitch_joint" type="revolute">
@@ -184,11 +175,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_upper_arm_roll_link.STL" />
+        <mesh filename="../meshes/visual/left_upper_arm_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
@@ -214,11 +203,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_upper_arm_yaw_link.STL" />
+        <mesh filename="../meshes/visual/left_upper_arm_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.05" rpy="0 0 0" />
@@ -244,11 +231,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_lower_arm_pitch_link.STL" />
+        <mesh filename="../meshes/visual/left_lower_arm_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="left_elbow_pitch_joint" type="revolute">
@@ -268,11 +253,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_hand_yaw_link.STL" />
+        <mesh filename="../meshes/visual/left_hand_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.05" rpy="0 0 0" />
@@ -298,11 +281,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_hand_pitch_link.STL" />
+        <mesh filename="../meshes/visual/left_hand_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="left_wrist_pitch_joint" type="revolute">
@@ -322,11 +303,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_hand_roll_link.STL" />
+        <mesh filename="../meshes/visual/left_hand_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="left_wrist_roll_joint" type="revolute">
@@ -354,11 +333,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_upper_arm_pitch_link.STL" />
+        <mesh filename="../meshes/visual/right_upper_arm_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="right_shoulder_pitch_joint" type="revolute">
@@ -378,11 +355,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_upper_arm_roll_link.STL" />
+        <mesh filename="../meshes/visual/right_upper_arm_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
@@ -408,11 +383,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_upper_arm_yaw_link.STL" />
+        <mesh filename="../meshes/visual/right_upper_arm_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.05" rpy="0 0 0" />
@@ -438,11 +411,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_lower_arm_pitch_link.STL" />
+        <mesh filename="../meshes/visual/right_lower_arm_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="right_elbow_pitch_joint" type="revolute">
@@ -462,11 +433,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_hand_yaw_link.STL" />
+        <mesh filename="../meshes/visual/right_hand_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.05" rpy="0 0 0" />
@@ -492,11 +461,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_hand_pitch_link.STL" />
+        <mesh filename="../meshes/visual/right_hand_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="right_wrist_pitch_joint" type="revolute">
@@ -516,11 +483,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_hand_roll_link.STL" />
+        <mesh filename="../meshes/visual/right_hand_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="right_wrist_roll_joint" type="revolute">
@@ -548,11 +513,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_thigh_pitch_link.STL" />
+        <mesh filename="../meshes/visual/left_thigh_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="left_hip_pitch_joint" type="revolute">
@@ -572,11 +535,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_thigh_roll_link.STL" />
+        <mesh filename="../meshes/visual/left_thigh_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="left_hip_roll_joint" type="revolute">
@@ -596,11 +557,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_thigh_yaw_link.STL" />
+        <mesh filename="../meshes/visual/left_thigh_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.19" rpy="0 0 0" />
@@ -626,11 +585,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_shank_pitch_link.STL" />
+        <mesh filename="../meshes/visual/left_shank_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.165" rpy="0 0 0" />
@@ -656,11 +613,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_foot_pitch_link.STL" />
+        <mesh filename="../meshes/visual/left_foot_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="left_ankle_pitch_joint" type="revolute">
@@ -680,11 +635,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/left_foot_roll_link.STL" />
+        <mesh filename="../meshes/visual/left_foot_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0.06 -0.025 -0.033" rpy="0 1.57 0" />
@@ -716,11 +669,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_thigh_pitch_link.STL" />
+        <mesh filename="../meshes/visual/right_thigh_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="right_hip_pitch_joint" type="revolute">
@@ -740,11 +691,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_thigh_roll_link.STL" />
+        <mesh filename="../meshes/visual/right_thigh_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="right_hip_roll_joint" type="revolute">
@@ -764,11 +713,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_thigh_yaw_link.STL" />
+        <mesh filename="../meshes/visual/right_thigh_yaw_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.19" rpy="0 0 0" />
@@ -794,11 +741,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_shank_pitch_link.STL" />
+        <mesh filename="../meshes/visual/right_shank_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.165" rpy="0 0 0" />
@@ -824,11 +769,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_foot_pitch_link.STL" />
+        <mesh filename="../meshes/visual/right_foot_pitch_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
   </link>
   <joint name="right_ankle_pitch_joint" type="revolute">
@@ -848,11 +791,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/gr2v3_8_7/right_foot_roll_link.STL" />
+        <mesh filename="../meshes/visual/right_foot_roll_link.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0.06 -0.025 -0.033" rpy="0 1.57 0" />
@@ -897,11 +838,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/dummy_hand/dummy_left_hand.STL" />
+        <mesh filename="../meshes/visual/dummy_left_hand.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.055" rpy="0 0 0" />
@@ -922,11 +861,9 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../meshes/dummy_hand/dummy_right_hand.STL" />
+        <mesh filename="../meshes/visual/dummy_right_hand.obj" />
       </geometry>
-      <material name="">
-        <color rgba="1 1 1 1" />
-      </material>
+      <material name="shell" />
     </visual>
     <collision>
       <origin xyz="0 0 -0.055" rpy="0 0 0" />

@@ -1,3 +1,10 @@
+**2026-12-15**
+- Added the N1 Raw and Rotor USD models and textured visuals for both N1 URDFs. The [lineup](pictures/supermodels-lineup.png) shows all five humanoids.
+- Restored ten PhysX finger mimic constraints in the GR1 T2 FDH6 USD. Each hand has six independently driven joints.
+- Added UV-mapped visual meshes and USD files for GR1 T2 and GR2 V3.8.7. Updated all five URDFs and both GR2 V3.8.7 MJCF files. See the [model previews and downloads](README.md#gr1-t2-and-gr2-v387).
+- Replaced the previous GR3 V2.2.4 and GR3 Mini V3.0.0 files with three GR3 and two Mini configurations in URDF and USD. GR3 offers bare wrists with or without arm collisions and a separate FDH6 model. Both Mini configurations retain the Mini dummy hands.
+- When updating existing paths, use the [model index](README.md#gr3-and-gr3-mini). Each version stores its maps in `textures/` alongside `meshes/`.
+
 **2025-11-08**
 - GRx:
     GR2: remove legacy urdf, and updated the most recent urdf.

@@ -4,6 +4,9 @@
 
 <robot
         name="N1">
+    <material name="shell">
+        <texture filename="../textures/base_color.png"/>
+    </material>
     <link
             name="base_link">
         <inertial>
@@ -26,13 +29,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/base_link.STL"/>
+                        filename="../meshes/visual/base_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -65,13 +64,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_thigh_pitch_link.STL"/>
+                        filename="../meshes/visual/left_thigh_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -123,13 +118,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_thigh_roll_link.STL"/>
+                        filename="../meshes/visual/left_thigh_roll_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -180,13 +171,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_thigh_yaw_link.STL"/>
+                        filename="../meshes/visual/left_thigh_yaw_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -237,13 +224,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_shank_pitch_link.STL"/>
+                        filename="../meshes/visual/left_shank_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -294,13 +277,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_foot_roll_link.STL"/>
+                        filename="../meshes/visual/left_foot_roll_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -352,13 +331,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_foot_pitch_link.STL"/>
+                        filename="../meshes/visual/left_foot_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -410,13 +385,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_thigh_pitch_link.STL"/>
+                        filename="../meshes/visual/right_thigh_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -468,13 +439,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_thigh_roll_link.STL"/>
+                        filename="../meshes/visual/right_thigh_roll_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -525,13 +492,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_thigh_yaw_link.STL"/>
+                        filename="../meshes/visual/right_thigh_yaw_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -582,13 +545,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_shank_pitch_link.STL"/>
+                        filename="../meshes/visual/right_shank_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -639,13 +598,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_foot_roll_link.STL"/>
+                        filename="../meshes/visual/right_foot_roll_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -697,13 +652,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_foot_pitch_link.STL"/>
+                        filename="../meshes/visual/right_foot_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -755,13 +706,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/imu_link.STL"/>
+                        filename="../meshes/visual/imu_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -808,13 +755,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/waist_yaw_link.STL"/>
+                        filename="../meshes/visual/waist_yaw_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -865,13 +808,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/torso_link.STL"/>
+                        filename="../meshes/visual/torso_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -925,13 +864,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/camera_link.STL"/>
+                        filename="../meshes/visual/camera_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -978,13 +913,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_upper_arm_pitch_link.STL"/>
+                        filename="../meshes/visual/left_upper_arm_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -1036,13 +967,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_upper_arm_roll_link.STL"/>
+                        filename="../meshes/visual/left_upper_arm_roll_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -1093,13 +1020,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_upper_arm_yaw_link.STL"/>
+                        filename="../meshes/visual/left_upper_arm_yaw_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -1150,13 +1073,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_lower_arm_pitch_link.STL"/>
+                        filename="../meshes/visual/left_lower_arm_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -1208,13 +1127,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_hand_yaw_link.STL"/>
+                        filename="../meshes/visual/left_hand_yaw_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -1265,13 +1180,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/left_end_effector_link.STL"/>
+                        filename="../meshes/visual/left_end_effector_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -1317,13 +1228,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_upper_arm_pitch_link.STL"/>
+                        filename="../meshes/visual/right_upper_arm_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -1375,13 +1282,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_upper_arm_roll_link.STL"/>
+                        filename="../meshes/visual/right_upper_arm_roll_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -1432,13 +1335,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_upper_arm_yaw_link.STL"/>
+                        filename="../meshes/visual/right_upper_arm_yaw_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -1489,13 +1388,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_lower_arm_pitch_link.STL"/>
+                        filename="../meshes/visual/right_lower_arm_pitch_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <!-- <collision>
           <origin
@@ -1547,13 +1442,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_hand_yaw_link.STL"/>
+                        filename="../meshes/visual/right_hand_yaw_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin
@@ -1604,13 +1495,9 @@
                     rpy="0 0 0"/>
             <geometry>
                 <mesh
-                        filename="../meshes/right_end_effector_link.STL"/>
+                        filename="../meshes/visual/right_end_effector_link.obj"/>
             </geometry>
-            <material
-                    name="">
-                <color
-                        rgba="1 1 1 1"/>
-            </material>
+            <material name="shell"/>
         </visual>
         <collision>
             <origin

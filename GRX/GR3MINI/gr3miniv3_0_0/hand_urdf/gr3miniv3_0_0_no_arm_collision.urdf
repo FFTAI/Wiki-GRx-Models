@@ -1,0 +1,821 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="gr3miniv3_0_0">
+  <material name="mini_shell">
+    <texture filename="../textures/base_color.png" />
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-1.79368e-03 -4.00807e-05 2.47362e-02" rpy="0 0 0" />
+      <mass value="3.72532e+00" />
+      <inertia ixx="1.42219e-02" ixy="-4.21823e-06" ixz="3.67804e-05" iyy="1.27582e-02" iyz="4.76430e-06" izz="9.64847e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/base_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.57 0 0" />
+      <geometry>
+        <cylinder radius="0.065" length="0.15" />
+      </geometry>
+    </collision>
+    <collision name="base_collision_right">
+      <origin xyz="0.00 -0.07 -0.01" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.08" />
+      </geometry>
+    </collision>
+    <collision name="base_collision_left">
+      <origin xyz="0.00 0.07 -0.01" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.08" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_yaw_link">
+    <inertial>
+      <origin xyz="8.91231e-04 2.06505e-05 1.16733e-01" rpy="0 0 0" />
+      <mass value="5.93517e-01" />
+      <inertia ixx="5.83145e-04" ixy="1.53094e-07" ixz="-8.34387e-06" iyy="5.79639e-04" iyz="2.87982e-07" izz="6.96118e-04" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/waist_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="torso_link">
+    <inertial>
+      <origin xyz="-1.6292968e-02 -5.4296493e-04 1.4750030e-01" rpy="0 0 0" />
+      <mass value="9.7753282e+00" />
+      <inertia ixx="1.0889160e-01" ixy="-9.7403799e-05" ixz="3.7578758e-03" iyy="1.0232142e-01" iyz="-3.5290579e-04" izz="5.6464500e-02" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/torso_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="collar_front">
+      <origin xyz="0.075 0 0.24" rpy="1.5707 0 0" />
+      <geometry>
+        <cylinder radius="0.03" length="0.12" />
+      </geometry>
+    </collision>
+    <collision name="collar_left">
+      <origin xyz="0 0.09 0.27" rpy="0 1.82 -0.14" />
+      <geometry>
+        <cylinder radius="0.02" length="0.1" />
+      </geometry>
+    </collision>
+    <collision name="collar_right">
+      <origin xyz="0 -0.09 0.27" rpy="0 -1.22 0.14" />
+      <geometry>
+        <cylinder radius="0.02" length="0.1" />
+      </geometry>
+    </collision>
+    <collision name="handle_back">
+      <origin xyz="-0.148 0 0.31" rpy="1.5707 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.14" />
+      </geometry>
+    </collision>
+    <collision name="torso_collision_lower_one">
+      <origin xyz="-0.020 0 0.1" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.11" length="0.18" />
+      </geometry>
+    </collision>
+    <collision name="torso_collision_lower_two">
+      <origin xyz="0.01 0 0.1" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.11" length="0.18" />
+      </geometry>
+    </collision>
+    <collision name="torso_collision_lower_three">
+      <origin xyz="-0.048 0.044 0.05" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.07" length="0.1" />
+      </geometry>
+    </collision>
+    <collision name="torso_collision_lower_four">
+      <origin xyz="-0.048 -0.044 0.05" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.07" length="0.1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="head_yaw_link">
+    <inertial>
+      <origin xyz="-1.04038e-02 -1.06085e-02 2.98867e-02" rpy="0 0 0" />
+      <mass value="4.33647e-01" />
+      <inertia ixx="4.19495e-04" ixy="-5.19933e-06" ixz="5.31937e-05" iyy="4.00476e-04" iyz="2.98622e-05" izz="2.13069e-04" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/head_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="head_pitch_link">
+    <inertial>
+      <origin xyz="1.62320e-02 -2.47894e-03 -8.50231e-03" rpy="0 0 0" />
+      <mass value="9.99171e-01" />
+      <inertia ixx="4.61484e-03" ixy="-3.74409e-05" ixz="5.11897e-04" iyy="4.14401e-03" iyz="2.37717e-05" izz="4.73428e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/head_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="head_collision_one">
+      <origin xyz="0 0 -0.01" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.10" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="camera_head_link">
+    <inertial>
+      <origin xyz="-8.43509e-03 2.40353e-07 -5.31084e-04" rpy="0 0 0" />
+      <mass value="4.99971e-03" />
+      <inertia ixx="1.55076e-07" ixy="0" ixz="-9.92849e-09" iyy="2.53001e-07" iyz="-9.80975e-10" izz="2.22780e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/camera_head_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="imu_link">
+    <inertial>
+      <origin xyz="-2.53204e-03 3.20000e-04 9.46521e-03" rpy="0 0 0" />
+      <mass value="2.32083e-02" />
+      <inertia ixx="4.96074e-06" ixy="0" ixz="-1.90326e-07" iyy="3.64553e-06" iyz="0" izz="1.84804e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/imu_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_thigh_pitch_link">
+    <inertial>
+      <origin xyz="-8.53560e-03 -8.16798e-03 -7.71958e-02" rpy="0 0 0" />
+      <mass value="1.96865e+00" />
+      <inertia ixx="8.04314e-03" ixy="1.23681e-04" ixz="-4.69090e-04" iyy="7.20765e-03" iyz="1.23155e-03" izz="2.80459e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_thigh_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_thigh_roll_link">
+    <inertial>
+      <origin xyz="1.08509e-02 7.10346e-06 -4.12061e-02" rpy="0 0 0" />
+      <mass value="1.17020e+00" />
+      <inertia ixx="2.88220e-03" ixy="-6.43595e-07" ixz="-3.11544e-04" iyy="2.73789e-03" iyz="-1.15389e-06" izz="1.36631e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_thigh_roll_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_thigh_yaw_link">
+    <inertial>
+      <origin xyz="-9.58170e-03 -8.50220e-03 -9.00004e-02" rpy="0 0 0" />
+      <mass value="2.15496e+00" />
+      <inertia ixx="8.36496e-03" ixy="-2.43655e-04" ixz="-1.13348e-03" iyy="9.07171e-03" iyz="-8.83093e-04" izz="3.61108e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_thigh_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="left_thigh_yaw_collision">
+      <origin xyz="0.0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.065" length="0.10" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_shank_pitch_link">
+    <inertial>
+      <origin xyz="1.40308e-02 2.32183e-03 -1.18042e-01" rpy="0 0 0" />
+      <mass value="3.12306e+00" />
+      <inertia ixx="2.13892e-02" ixy="7.19394e-05" ixz="2.29591e-04" iyy="2.17625e-02" iyz="-7.26440e-04" izz="3.97455e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_shank_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="left_shank_one">
+      <origin xyz="0.00 0.0 0.0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.07" />
+      </geometry>
+    </collision>
+    <collision name="left_shank_two">
+      <origin xyz="0.0 0.0 -0.15" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.06" length="0.16" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_foot_pitch_link">
+    <inertial>
+      <origin xyz="0 -1.15038e-04 1.07817e-07" rpy="0 0 0" />
+      <mass value="9.09603e-02" />
+      <inertia ixx="9.87424e-06" ixy="-4.44492e-10" ixz="2.01267e-10" iyy="7.50423e-06" iyz="0" izz="1.29575e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_foot_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_foot_roll_link">
+    <inertial>
+      <origin xyz="3.0272E-02 2.5665E-03 -3.1467E-02" rpy="0 0 0" />
+      <mass value="1.1749" />
+      <inertia ixx="1.4486E-03" ixy="-1.7602E-04" ixz="2.1087E-04" iyy="5.4807E-03" iyz="2.3729E-05" izz="6.0820E-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_foot_roll_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="cylinder_foot_1">
+      <origin xyz="0.033 -0.025 -0.037" rpy="0 1.57 0.03" />
+      <geometry>
+        <cylinder radius="0.02" length="0.22" />
+      </geometry>
+    </collision>
+    <collision name="cylinder_foot_2">
+      <origin xyz="0.033 0.032 -0.037" rpy="0 1.57 0.07" />
+      <geometry>
+        <cylinder radius="0.02" length="0.22" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_thigh_pitch_link">
+    <inertial>
+      <origin xyz="-8.53560e-03 8.16798e-03 -7.71958e-02" rpy="0 0 0" />
+      <mass value="1.96865e+00" />
+      <inertia ixx="8.04314e-03" ixy="-1.23681e-04" ixz="-4.69090e-04" iyy="7.20765e-03" iyz="-1.23155e-03" izz="2.80459e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_thigh_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_thigh_roll_link">
+    <inertial>
+      <origin xyz="1.08509e-02 -7.10346e-06 -4.12061e-02" rpy="0 0 0" />
+      <mass value="1.17020e+00" />
+      <inertia ixx="2.88220e-03" ixy="6.43595e-07" ixz="-3.11544e-04" iyy="2.73789e-03" iyz="1.15389e-06" izz="1.36631e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_thigh_roll_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_thigh_yaw_link">
+    <inertial>
+      <origin xyz="-9.58170e-03 8.50220e-03 -9.00004e-02" rpy="0 0 0" />
+      <mass value="2.15496e+00" />
+      <inertia ixx="8.36496e-03" ixy="2.43655e-04" ixz="-1.13348e-03" iyy="9.07171e-03" iyz="8.83093e-04" izz="3.61108e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_thigh_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="right_thigh_yaw_collision">
+      <origin xyz="0.0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.065" length="0.10" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_shank_pitch_link">
+    <inertial>
+      <origin xyz="1.40308e-02 -2.32183e-03 -1.18042e-01" rpy="0 0 0" />
+      <mass value="3.12306e+00" />
+      <inertia ixx="2.13892e-02" ixy="-7.19394e-05" ixz="2.29591e-04" iyy="2.17625e-02" iyz="7.26440e-04" izz="3.97455e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_shank_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="right_shank_one">
+      <origin xyz="0.00 0.0 0.0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.07" />
+      </geometry>
+    </collision>
+    <collision name="right_shank_two">
+      <origin xyz="0.0 0.0 -0.15" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.06" length="0.16" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_foot_pitch_link">
+    <inertial>
+      <origin xyz="0 1.15038e-04 1.07817e-07" rpy="0 0 0" />
+      <mass value="9.09603e-02" />
+      <inertia ixx="9.87424e-06" ixy="4.44492e-10" ixz="2.01267e-10" iyy="7.50423e-06" iyz="0" izz="1.29575e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_foot_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_foot_roll_link">
+    <inertial>
+      <origin xyz="3.0272E-02 -2.5665E-03 -3.1467E-02" rpy="0 0 0" />
+      <mass value="1.1749" />
+      <inertia ixx="1.4486E-03" ixy="1.7602E-04" ixz="2.1087E-04" iyy="5.4807E-03" iyz="-2.3729E-05" izz="6.0820E-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_foot_roll_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+    <collision name="cylinder_foot_1">
+      <origin xyz="0.033 0.025 -0.037" rpy="0 1.57 -0.03" />
+      <geometry>
+        <cylinder radius="0.02" length="0.22" />
+      </geometry>
+    </collision>
+    <collision name="cylinder_foot_2">
+      <origin xyz="0.033 -0.032 -0.037" rpy="0 1.57 -0.07" />
+      <geometry>
+        <cylinder radius="0.02" length="0.22" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_upper_arm_pitch_link">
+    <inertial>
+      <origin xyz="-5.22150e-03 3.14164e-02 -6.66141e-03" rpy="0 0 0" />
+      <mass value="1.00582e+00" />
+      <inertia ixx="1.55900e-03" ixy="9.26622e-05" ixz="-2.11634e-05" iyy="8.36366e-04" iyz="1.35322e-04" izz="1.60691e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_upper_arm_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_upper_arm_roll_link">
+    <inertial>
+      <origin xyz="2.15162e-03 1.64487e-04 -5.25603e-02" rpy="0 0 0" />
+      <mass value="8.81434e-01" />
+      <inertia ixx="1.61135e-03" ixy="-2.66677e-07" ixz="-1.24003e-04" iyy="1.96136e-03" iyz="1.28129e-05" izz="8.98409e-04" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_upper_arm_roll_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_upper_arm_yaw_link">
+    <inertial>
+      <origin xyz="1.23457e-02 -7.11983e-03 -2.97007e-02" rpy="0 0 0" />
+      <mass value="9.00272e-01" />
+      <inertia ixx="1.47525e-03" ixy="4.65519e-05" ixz="2.28880e-04" iyy="1.51569e-03" iyz="-1.18762e-04" izz="8.75035e-04" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_upper_arm_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_lower_arm_pitch_link">
+    <inertial>
+      <origin xyz="-1.72633e-02 4.9540E-03 -9.72113e-02" rpy="0 0 0" />
+      <mass value="1.10727e+00" />
+      <inertia ixx="5.44588e-03" ixy="-7.06616e-05" ixz="-4.16770e-04" iyy="5.40804e-03" iyz="-4.55783e-04" izz="1.28350e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_lower_arm_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_hand_yaw_link">
+    <inertial>
+      <origin xyz="2.31941e-04 4.4171E-07 1.20509e-02" rpy="0 0 0" />
+      <mass value="8.21167e-02" />
+      <inertia ixx="3.47327e-05" ixy="2.35524e-09" ixz="2.02991e-07" iyy="3.46452e-05" iyz="3.91508e-10" izz="1.41389e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_hand_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="left_end_effector_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.00000e-04" />
+      <inertia ixx="1.00000e-09" ixy="0" ixz="0" iyy="1.00000e-09" iyz="0" izz="1.00000e-09" />
+    </inertial>
+  </link>
+  <link name="right_upper_arm_pitch_link">
+    <inertial>
+      <origin xyz="-5.22150e-03 -3.14164e-02 -6.66141e-03" rpy="0 0 0" />
+      <mass value="1.00582e+00" />
+      <inertia ixx="1.55900e-03" ixy="-9.26622e-05" ixz="-2.11634e-05" iyy="8.36366e-04" iyz="-1.35322e-04" izz="1.60691e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_upper_arm_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_upper_arm_roll_link">
+    <inertial>
+      <origin xyz="2.15162e-03 -1.64487e-04 -5.25603e-02" rpy="0 0 0" />
+      <mass value="8.81434e-01" />
+      <inertia ixx="1.61135e-03" ixy="2.66677e-07" ixz="-1.24003e-04" iyy="1.96136e-03" iyz="-1.28129e-05" izz="8.98409e-04" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_upper_arm_roll_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_upper_arm_yaw_link">
+    <inertial>
+      <origin xyz="1.23457e-02 7.11983e-03 -2.97007e-02" rpy="0 0 0" />
+      <mass value="9.00272e-01" />
+      <inertia ixx="1.47525e-03" ixy="-4.65519e-05" ixz="2.28880e-04" iyy="1.51569e-03" iyz="1.18762e-04" izz="8.75035e-04" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_upper_arm_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_lower_arm_pitch_link">
+    <inertial>
+      <origin xyz="-1.72633e-02 -4.9540E-03 -9.72113e-02" rpy="0 0 0" />
+      <mass value="1.10727e+00" />
+      <inertia ixx="5.44588e-03" ixy="7.06616e-05" ixz="-4.16770e-04" iyy="5.40804e-03" iyz="4.55783e-04" izz="1.28350e-03" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_lower_arm_pitch_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_hand_yaw_link">
+    <inertial>
+      <origin xyz="2.31941e-04 -4.4171E-07 1.20509e-02" rpy="0 0 0" />
+      <mass value="8.21167e-02" />
+      <inertia ixx="3.47327e-05" ixy="-2.35524e-09" ixz="2.02991e-07" iyy="3.46452e-05" iyz="-3.91508e-10" izz="1.41389e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_hand_yaw_link.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <link name="right_end_effector_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.00000e-04" />
+      <inertia ixx="1.00000e-09" ixy="0" ixz="0" iyy="1.00000e-09" iyz="0" izz="1.00000e-09" />
+    </inertial>
+  </link>
+  <joint name="waist_yaw_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="waist_yaw_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-2.5307" upper="2.5307" effort="140.0" velocity="13.6136" />
+    <dynamics armature="0.029" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="torso_joint" type="fixed" dont_collapse="true">
+    <parent link="waist_yaw_link" />
+    <child link="torso_link" />
+    <origin xyz="0 0 1.29500e-01" rpy="0 0 0" />
+  </joint>
+  <joint name="head_yaw_joint" type="revolute">
+    <parent link="torso_link" />
+    <child link="head_yaw_link" />
+    <origin xyz="0 0 3.36700e-01" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-1.4835" upper="1.4835" effort="11.0" velocity="5.236" />
+    <dynamics armature="0.049" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="head_pitch_joint" type="revolute">
+    <parent link="head_yaw_link" />
+    <child link="head_pitch_link" />
+    <origin xyz="-1.35000e-02 0 4.25000e-02" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-0.5585" upper="0.2094" effort="11.0" velocity="5.236" />
+    <dynamics armature="0.049" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="camera_head_joint" type="fixed">
+    <parent link="head_pitch_link" />
+    <child link="camera_head_link" />
+    <origin xyz="9.99451e-02 0 3.08604e-02" rpy="0 0 0" />
+  </joint>
+  <joint name="imu_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="5.17500e-02 -3.20000e-04 1.20600e-02" rpy="0 0 0" />
+  </joint>
+  <joint name="left_hip_pitch_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="left_thigh_pitch_link" />
+    <origin xyz="0 9.50000e-02 0" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-2.1293" upper="1.9198" effort="140.0" velocity="13.6136" />
+    <dynamics armature="0.029" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_hip_roll_joint" type="revolute">
+    <parent link="left_thigh_pitch_link" />
+    <child link="left_thigh_roll_link" />
+    <origin xyz="0 0 -1.15000e-01" rpy="0 0 0" />
+    <axis xyz="1.0 0 0" />
+    <limit lower="-0.6108" upper="1.6057" effort="140" velocity="13.6136" />
+    <dynamics armature="0.029" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_hip_yaw_joint" type="revolute">
+    <parent link="left_thigh_roll_link" />
+    <child link="left_thigh_yaw_link" />
+    <origin xyz="0 0 -8.26000e-02" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-2.4783" upper="2.4783" effort="42.0" velocity="16.2316" />
+    <dynamics armature="0.009" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_knee_pitch_joint" type="revolute">
+    <parent link="left_thigh_yaw_link" />
+    <child link="left_shank_pitch_link" />
+    <origin xyz="-2.24000e-02 0 -1.37400e-01" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-0.0349" upper="2.4783" effort="140.0" velocity="13.614" />
+    <dynamics armature="0.029" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_ankle_pitch_joint" type="revolute">
+    <parent link="left_shank_pitch_link" />
+    <child link="left_foot_pitch_link" />
+    <origin xyz="0 0 -2.90000e-01" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-0.9599" upper="0.5235" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.0127" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_ankle_roll_joint" type="revolute">
+    <parent link="left_foot_pitch_link" />
+    <child link="left_foot_roll_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="1.0 0 0" />
+    <limit lower="-0.4363" upper="0.4363" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.00624" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_hip_pitch_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="right_thigh_pitch_link" />
+    <origin xyz="0 -9.50000e-02 0" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-2.1293" upper="1.9198" effort="140.0" velocity="13.6136" />
+    <dynamics armature="0.029" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_hip_roll_joint" type="revolute">
+    <parent link="right_thigh_pitch_link" />
+    <child link="right_thigh_roll_link" />
+    <origin xyz="0 0 -1.15000e-01" rpy="0 0 0" />
+    <axis xyz="1.0 0 0" />
+    <limit lower="-1.6057" upper="0.6108" effort="140" velocity="13.6136" />
+    <dynamics armature="0.029" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_hip_yaw_joint" type="revolute">
+    <parent link="right_thigh_roll_link" />
+    <child link="right_thigh_yaw_link" />
+    <origin xyz="0 0 -8.26000e-02" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-2.4783" upper="2.4783" effort="42.0" velocity="16.2316" />
+    <dynamics armature="0.009" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_knee_pitch_joint" type="revolute">
+    <parent link="right_thigh_yaw_link" />
+    <child link="right_shank_pitch_link" />
+    <origin xyz="-2.24000e-02 0 -1.37400e-01" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-0.0349" upper="2.4783" effort="140.0" velocity="13.614" />
+    <dynamics armature="0.029" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_ankle_pitch_joint" type="revolute">
+    <parent link="right_shank_pitch_link" />
+    <child link="right_foot_pitch_link" />
+    <origin xyz="0 0 -2.90000e-01" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-0.9599" upper="0.5235" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.0127" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_ankle_roll_joint" type="revolute">
+    <parent link="right_foot_pitch_link" />
+    <child link="right_foot_roll_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="1.0 0 0" />
+    <limit lower="-0.4363" upper="0.4363" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.00624" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_shoulder_pitch_joint" type="revolute">
+    <parent link="torso_link" />
+    <child link="left_upper_arm_pitch_link" />
+    <origin xyz="-1.50000e-02 1.19650e-01 1.93800e-01" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-3.2288" upper="2.4434" effort="42.0" velocity="16.2316" />
+    <dynamics armature="0.009" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_shoulder_roll_joint" type="revolute">
+    <parent link="left_upper_arm_pitch_link" />
+    <child link="left_upper_arm_roll_link" />
+    <origin xyz="0 4.91000e-02 -1.00000e-02" rpy="1.74533e-01 0 0" />
+    <axis xyz="1.0 0 0" />
+    <limit lower="-0.349" upper="2.0943" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.003" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_shoulder_yaw_joint" type="revolute">
+    <parent link="left_upper_arm_roll_link" />
+    <child link="left_upper_arm_yaw_link" />
+    <origin xyz="0 0 -1.21000e-01" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-2.7052" upper="2.7052" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.003" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_elbow_pitch_joint" type="revolute">
+    <parent link="left_upper_arm_yaw_link" />
+    <child link="left_lower_arm_pitch_link" />
+    <origin xyz="2.00000e-02 0 -4.93000e-02" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-2.2689" upper="0.0349" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.003" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_wrist_yaw_joint" type="revolute">
+    <parent link="left_lower_arm_pitch_link" />
+    <child link="left_hand_yaw_link" />
+    <origin xyz="-2.00016e-02 0 -1.76000e-01" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-2.7401" upper="2.7401" effort="11.0" velocity="5.236" />
+    <dynamics armature="0.049" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="left_end_effector_joint" type="fixed">
+    <parent link="left_hand_yaw_link" />
+    <child link="left_end_effector_link" />
+    <origin xyz="0 0 -1.80000e-02" rpy="0 0 0" />
+  </joint>
+  <joint name="right_shoulder_pitch_joint" type="revolute">
+    <parent link="torso_link" />
+    <child link="right_upper_arm_pitch_link" />
+    <origin xyz="-1.50000e-02 -1.19650e-01 1.93800e-01" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-3.2288" upper="2.4434" effort="42.0" velocity="16.2316" />
+    <dynamics armature="0.009" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_shoulder_roll_joint" type="revolute">
+    <parent link="right_upper_arm_pitch_link" />
+    <child link="right_upper_arm_roll_link" />
+    <origin xyz="0 -4.91000e-02 -1.00000e-02" rpy="-1.74533e-01 0 0" />
+    <axis xyz="1.0 0 0" />
+    <limit lower="-2.0943" upper="0.349" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.003" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_shoulder_yaw_joint" type="revolute">
+    <parent link="right_upper_arm_roll_link" />
+    <child link="right_upper_arm_yaw_link" />
+    <origin xyz="0 0 -1.21000e-01" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-2.7052" upper="2.7052" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.003" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_elbow_pitch_joint" type="revolute">
+    <parent link="right_upper_arm_yaw_link" />
+    <child link="right_lower_arm_pitch_link" />
+    <origin xyz="2.00000e-02 0 -4.93000e-02" rpy="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit lower="-2.2689" upper="0.0349" effort="28.5" velocity="20.944" />
+    <dynamics armature="0.003" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_wrist_yaw_joint" type="revolute">
+    <parent link="right_lower_arm_pitch_link" />
+    <child link="right_hand_yaw_link" />
+    <origin xyz="-2.00016e-02 0 -1.76000e-01" rpy="0 0 0" />
+    <axis xyz="0 0 1.0" />
+    <limit lower="-2.7401" upper="2.7401" effort="11.0" velocity="5.236" />
+    <dynamics armature="0.049" friction="0.01" damping="0.01" />
+  </joint>
+  <joint name="right_end_effector_joint" type="fixed">
+    <parent link="right_hand_yaw_link" />
+    <child link="right_end_effector_link" />
+    <origin xyz="0 0 -1.80000e-02" rpy="0 0 0" />
+  </joint>
+  <link name="left_dummy_hand_link">
+    <inertial>
+      <origin xyz="2.61844e-04 -1.16946e-04 -3.36280e-02" rpy="0 0 0" />
+      <mass value="1.64582e-01" />
+      <inertia ixx="6.87098e-05" ixy="2.25205e-06" ixz="-3.35400e-06" iyy="9.09055e-05" iyz="-4.36537e-06" izz="6.50625e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/left_dummy_hand_link.obj" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <joint name="left_dummy_hand_joint" type="fixed">
+    <parent link="left_end_effector_link" />
+    <child link="left_dummy_hand_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="right_dummy_hand_link">
+    <inertial>
+      <origin xyz="2.61844e-04 1.16946e-04 -3.36280e-02" rpy="0 0 0" />
+      <mass value="1.64582e-01" />
+      <inertia ixx="6.87098e-05" ixy="-2.25205e-06" ixz="-3.35400e-06" iyy="9.09055e-05" iyz="4.36537e-06" izz="6.50625e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/gr3miniv3_0_0/right_dummy_hand_link.obj" />
+      </geometry>
+      <material name="mini_shell" />
+    </visual>
+  </link>
+  <joint name="right_dummy_hand_joint" type="fixed">
+    <parent link="right_end_effector_link" />
+    <child link="right_dummy_hand_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+</robot>
